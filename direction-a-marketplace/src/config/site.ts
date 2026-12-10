@@ -33,8 +33,8 @@ export const site = {
 
   // Explainer video. While `src` is null a placeholder is shown.
   video: {
-    src: null as string | null, // e.g. "/video/explainer.mp4"
-    poster: null as string | null, // e.g. "/video/poster.jpg"
+    src: "https://pub-651dab8e11fb4c4b8e1ca4a7183ec3bc.r2.dev/awc-funnel-video.mp4" as string | null,
+    poster: "https://pub-651dab8e11fb4c4b8e1ca4a7183ec3bc.r2.dev/awc-funnel-poster.jpg" as string | null,
     label: "90 sec explainer",
   },
 
